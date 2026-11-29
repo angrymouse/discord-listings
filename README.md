@@ -26,6 +26,14 @@
   #### Cons:
   - No rating system, you can't leave review about server.
   - Most english audience and servers (If your server is English-based server, it's fine, but if it's Russian-based, you better look at the next listings)
+- ### [DiscordBase](https://discordbase.com)
+  Free server list where you don't need to add a bot to list your server.
+  #### Pros:
+  - No bot required to list (an optional bot adds /boost and free emojis)
+  - Browse by tag, language and country
+  - Clean, fast design
+  #### Cons:
+  - Young site, so less traffic than the biggest lists
 - ### [SD.C (Server-Discord.com)](https://server-discord.com)
   SD.C is one of largest Russian server listings
   #### Pros:
