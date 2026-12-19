@@ -50,3 +50,13 @@
   - Bad moderaion.
   - Small tags count.
   
+- ### [DiscordPlace](https://discordplace.com)
+  DiscordPlace lists Discord servers and bots. Its Trending sort combines the latest bump, this week's votes and server activity.
+  #### Pros:
+  - Free to list your server
+  - `/bump` every 2 hours and `/vote` every 12 hours, directly from Discord
+  - Reviews, on the site or with `/review`
+  - Servers and bots on the same site
+  #### Cons:
+  - You need to add the DiscordPlace bot to get your server listed
+  - Much less traffic than DISBOARD
